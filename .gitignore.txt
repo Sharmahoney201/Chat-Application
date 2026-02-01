@@ -1,0 +1,32 @@
+# ======================
+# Node  React
+# ======================
+node_modules
+dist
+build
+.env
+.env.local
+.env.production
+.env.development
+
+# ======================
+# Java  Spring Boot
+# ======================
+target
+.log
+.class
+.jar
+.war
+
+# ======================
+# IDEs
+# ======================
+.idea
+.vscode
+.iml
+
+# ======================
+# OS
+# ======================
+.DS_Store
+Thumbs.db
